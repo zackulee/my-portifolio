@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zekarias Zeleke Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Zekarias Zeleke</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home-section reveal">
+    <h1>Hi, I'm Zekarias Zeleke</h1>
+    <p id="typed-text"></p>
+    
+    <!-- Profile Photo -->
+    <div class="profile-photo">
+      <img id="profile-img" src="images/profile.jpg" alt="Profile Photo">
+    </div>
+    
+    <!-- Upload photo dynamically -->
+    <input type="file" id="upload-photo" accept="image/*">
+
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section reveal">
+    <h2>About Me</h2>
+    <p>
+      I am a student and aspiring developer focused on web development and database design.
+      I enjoy building responsive websites, managing data with SQL Server, and solving technical challenges.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section reveal">
+    <h2>Skills</h2>
+    <div class="skill">
+      <p>HTML, CSS, JavaScript</p>
+      <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+    </div>
+    <div class="skill">
+      <p>React.js</p>
+      <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+    </div>
+    <div class="skill">
+      <p>SQL Server & Database Design</p>
+      <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+    </div>
+    <div class="skill">
+      <p>Git & GitHub</p>
+      <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section reveal">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <img src="images/school-system.png" alt="School Management System Screenshot">
+      <h3>School Management System</h3>
+      <p>Web-based system to manage classes, students, grades, and staff using React and SQL Server.</p>
+    </div>
+    <div class="project-card">
+      <img src="images/library-db.png" alt="Library Database Screenshot">
+      <h3>Library Database Design</h3>
+      <p>Designed and implemented a database schema for Addis Ababa University’s main library with ER diagram and queries.</p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="education-section reveal">
+    <h2>Education</h2>
+    <p>Masters in Information Technology Management (In Progress)</p>
+    <p>Certifications: SQL Server, Web Development (HTML, CSS, JS, React)</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section reveal">
+    <h2>Contact Me</h2>
+    <p>Email: zackzekarias@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/zekarias-zeleke" target="_blank">github.com/zekarias-zeleke</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/zekarias-zeleke" target="_blank">linkedin.com/in/zekarias-zeleke</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Zekarias Zeleke. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
